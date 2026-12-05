@@ -1,0 +1,5 @@
+/target/
+/bin/
+/GGUF-Guard.html
+/gguf-report.json
+/gguf-volume-report.json

@@ -1,0 +1,17 @@
+[package]
+name = "gguf-guard"
+version = "1.1.0"
+edition = "2021"
+rust-version = "1.83"
+license = "MIT"
+description = "Read-only local GGUF model and threat-indicator scanner"
+
+[lib]
+name = "gguf_guard"
+crate-type = ["rlib", "cdylib"]
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
